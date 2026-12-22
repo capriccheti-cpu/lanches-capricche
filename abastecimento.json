@@ -511,5 +511,25 @@
       "4": "",
       "5": ""
     }
+  },
+  "Entrada da Produção": {
+    "setor": "Entrada da Produção",
+    "abastecedor": "Augusto Monte da Silva",
+    "datahora": "2026-11-26",
+    "horario": "17:40",
+    "potes": {
+      "1": "AMANTEIGADO LEITE COBERTO ED. ESPECIAL",
+      "2": "AMANTEIGADO LEITE COBERTO ED. ESPECIAL",
+      "3": "",
+      "4": "",
+      "5": ""
+    },
+    "linhas": {
+      "1": "Linha 06",
+      "2": "Linha 06",
+      "3": "",
+      "4": "",
+      "5": ""
+    }
   }
 }
