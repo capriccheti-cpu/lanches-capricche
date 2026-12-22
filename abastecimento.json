@@ -515,18 +515,18 @@
   "Entrada da Produção": {
     "setor": "Entrada da Produção",
     "abastecedor": "Augusto Monte da Silva",
-    "datahora": "2026-11-26",
-    "horario": "17:40",
+    "datahora": "2026-12-22",
+    "horario": "17:41",
     "potes": {
-      "1": "AMANTEIGADO LEITE COBERTO ED. ESPECIAL",
-      "2": "AMANTEIGADO LEITE COBERTO ED. ESPECIAL",
+      "1": "AMANTEIGADO CERELICIA MAÇA E CANELA",
+      "2": "AMANTEIGADO CERELICIA LEITE E CEREAIS",
       "3": "",
       "4": "",
       "5": ""
     },
     "linhas": {
-      "1": "Linha 06",
-      "2": "Linha 06",
+      "1": "Linha 02",
+      "2": "Linha 02",
       "3": "",
       "4": "",
       "5": ""
