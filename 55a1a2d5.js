@@ -92,8 +92,17 @@
       //const chaveSetor = Object.keys(dados).find(
       //chave => normalizarSetor(chave) === normalizarSetor(SETOR)
       const aliasesSetores = {
-      blocoadm: "Bloco ADM"
-      };
+      blocosocial: "Bloco Social",
+      blocoadm: "Bloco ADM",
+      entradadaproducao: "Entrada da Produção",
+      paf: "PAF",
+      expedicao: "Expedição",
+      admindustrial: "ADM Industrial",
+      estoquepcp: "Estoque PCP",
+      obras: "Obras",
+      centralderesiduos: "Central de Residuos",
+      motoristas: "Motoristas"
+    };
 
       const chavePreferida = aliasesSetores[normalizarSetor(SETOR)];
 
