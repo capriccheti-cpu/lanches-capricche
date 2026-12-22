@@ -1,5 +1,16 @@
 ﻿  const RAW_URL="https://raw.githubusercontent.com/capriccheti-cpu/lanches-capricche/main/abastecimento.json";
-  const SETOR=new URLSearchParams(window.location.search).get("setor")||"ADM";
+  //const SETOR=new URLSearchParams(window.location.search).get("setor")||"ADM";
+  const setorURL = new URLSearchParams(window.location.search).get("setor") || "ADM";
+
+  const normalizarSetor = valor =>
+  String(valor)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-zA-Z0-9]/g, "")
+    .toLowerCase();
+
+  const SETOR = setorURL;
+
   const TOTAL_POTES=5;
 
   // Escapa qualquer valor vindo do JSON antes de injetar no HTML
@@ -77,10 +88,20 @@
       const res=await fetch(RAW_URL+"?t="+Date.now());
       if(!res.ok) throw new Error("Erro "+res.status);
       const dados=await res.json();
-      const d=dados[SETOR];
+      //const d=dados[SETOR];
+      const chaveSetor = Object.keys(dados).find(
+      chave => normalizarSetor(chave) === normalizarSetor(SETOR)
+      );
 
-      document.getElementById("banner-setor").innerHTML=`${I.pin(14)} Setor ${esc(SETOR)}`;
+      const d = chaveSetor ? dados[chaveSetor] : undefined;
+
+
+      //document.getElementById("banner-setor").innerHTML=`${I.pin(14)} Setor ${esc(SETOR)}`;
       marcarSync();
+
+      document.getElementById("banner-setor").innerHTML =
+        `${I.pin(14)} Setor ${esc(chaveSetor || SETOR)}`;
+      
 
       if(!dadosValidos(d)){
         renderAguardando();
