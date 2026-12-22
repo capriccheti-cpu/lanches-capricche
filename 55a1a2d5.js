@@ -89,8 +89,22 @@
       if(!res.ok) throw new Error("Erro "+res.status);
       const dados=await res.json();
       //const d=dados[SETOR];
-      const chaveSetor = Object.keys(dados).find(
-      chave => normalizarSetor(chave) === normalizarSetor(SETOR)
+      //const chaveSetor = Object.keys(dados).find(
+      //chave => normalizarSetor(chave) === normalizarSetor(SETOR)
+      const aliasesSetores = {
+      blocoadm: "Bloco ADM"
+      };
+
+      const chavePreferida = aliasesSetores[normalizarSetor(SETOR)];
+
+      const chaveSetor =
+      (chavePreferida && Object.prototype.hasOwnProperty.call(dados, chavePreferida)
+        ? chavePreferida
+        : undefined) ||
+        Object.keys(dados).find(
+        chave => normalizarSetor(chave) === normalizarSetor(SETOR)
+        );
+      
       );
 
       const d = chaveSetor ? dados[chaveSetor] : undefined;
