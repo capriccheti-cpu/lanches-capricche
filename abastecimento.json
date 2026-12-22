@@ -475,20 +475,20 @@
   "ADM Industrial": {
     "setor": "ADM Industrial",
     "abastecedor": "Augusto Monte da Silva",
-    "datahora": "2026-11-26",
-    "horario": "18:30",
+    "datahora": "2026-12-22",
+    "horario": "18:27",
     "potes": {
-      "1": "AMANTEIGADO CERELICIA CACAU E CEREAIS",
-      "2": "RECHEADO BLACK FUTURINHOS",
-      "3": "",
-      "4": "",
+      "1": "AMANTEIGADO CHOCOLATE CAPRICCHE",
+      "2": "AMANTEIGADO LEITE COBERTO ED. ESPECIAL",
+      "3": "AMANTEIGADO CERELICIA CACAU AVEIA E MEL",
+      "4": "AMANTEIGADO CERELICIA CACAU AVEIA E MEL",
       "5": ""
     },
     "linhas": {
       "1": "Linha 02",
-      "2": "Linha 02",
-      "3": "",
-      "4": "",
+      "2": "Linha 06",
+      "3": "Linha 02",
+      "4": "Linha 02",
       "5": ""
     }
   },
