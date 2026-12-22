@@ -105,7 +105,6 @@
         chave => normalizarSetor(chave) === normalizarSetor(SETOR)
         );
       
-      );
 
       const d = chaveSetor ? dados[chaveSetor] : undefined;
 
