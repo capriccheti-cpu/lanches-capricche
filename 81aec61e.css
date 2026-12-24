@@ -636,3 +636,32 @@ body{
   font-size:11px;
   letter-spacing:.02em;
 }
+
+/* Ajuste dos potes para dispositivos móveis */
+@media (max-width: 600px) {
+
+  .pote-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+
+  .pote-nome {
+    width: 100%;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
+
+  .pote-linha {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    white-space: nowrap;
+    margin-top: 2px;
+  }
+
+}
