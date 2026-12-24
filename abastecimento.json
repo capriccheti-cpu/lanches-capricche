@@ -535,18 +535,18 @@
   "Estoque e PCP": {
     "setor": "Estoque e PCP",
     "abastecedor": "Augusto Monte da Silva",
-    "datahora": "2026-11-26",
-    "horario": "15:15",
+    "datahora": "2026-12-24",
+    "horario": "15:16",
     "potes": {
-      "1": "AMANTEIGADO LEITE COBERTO ED. ESPECIAL",
-      "2": "AMANTEIGADO CERELICIA CACAU AVEIA E MEL",
+      "1": "WAFER ABACAXI FUTURINHOS",
+      "2": "MAMMA MIA INTEGRAL",
       "3": "",
       "4": "",
       "5": ""
     },
     "linhas": {
-      "1": "Linha 06",
-      "2": "Linha 02",
+      "1": "L. Wafer",
+      "2": "Linha 01",
       "3": "",
       "4": "",
       "5": ""
