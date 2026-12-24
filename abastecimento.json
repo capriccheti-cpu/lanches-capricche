@@ -551,5 +551,25 @@
       "4": "",
       "5": ""
     }
+  },
+  "Entrada da Fabrica": {
+    "setor": "Entrada da Fabrica",
+    "abastecedor": "Augusto Monte da Silva",
+    "datahora": "2026-12-22",
+    "horario": "18:14",
+    "potes": {
+      "1": "AMANTEIGADO CERELICIA CACAU E CEREAIS",
+      "2": "AMANTEIGADO CERELICIA CACAU E CEREAIS",
+      "3": "",
+      "4": "",
+      "5": ""
+    },
+    "linhas": {
+      "1": "Linha 02",
+      "2": "Linha 02",
+      "3": "",
+      "4": "",
+      "5": ""
+    }
   }
 }
