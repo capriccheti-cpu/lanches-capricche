@@ -455,18 +455,18 @@
   "Bloco ADM": {
     "setor": "Bloco ADM",
     "abastecedor": "Augusto Monte da Silva",
-    "datahora": "2026-12-22",
-    "horario": "17:06",
+    "datahora": "2026-12-24",
+    "horario": "11:45",
     "potes": {
-      "1": "AMANTEIGADO LEITE COBERTO ED. ESPECIAL",
-      "2": "AMANTEIGADO LEITE COBERTO ED. ESPECIAL",
+      "1": "WAFER ABACAXI FUTURINHOS",
+      "2": "CREAM CRACKER CAPRISHOW",
       "3": "",
       "4": "",
       "5": ""
     },
     "linhas": {
-      "1": "Linha 06",
-      "2": "Linha 06",
+      "1": "L. Wafer",
+      "2": "Linha 01",
       "3": "",
       "4": "",
       "5": ""
